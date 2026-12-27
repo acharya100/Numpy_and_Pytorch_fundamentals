@@ -1,12 +1,12 @@
 # Numpy
-Numpy Learning and exercises 
+Numpy Learning, exercises and Pytorch fundamentals
 
-This repository contains my NumPy learning journey.
+This repository contains my NumPy and Pytorch fundamentals learning journey.
 
 Topics:
-- NumPy basics
-- NumPy arrays
+- NumPy and Pytorch basics
+- NumPy and Pytorch arrays
 - Indexing and slicing
 - Broadcasting
-- NumPy random module
+- NumPy and Pytorch random module
 - Practice exercises
